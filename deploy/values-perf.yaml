@@ -14,7 +14,7 @@ pdb:
   minAvailable: 1
 env:
   DB_HOST: assay-perf.cbgo4msoq86y.us-east-2.rds.amazonaws.com
-  DB_NAME: cars_perf
+  DB_NAME: tripforge_cars
   MONGO_URI: mongodb://tripforge-perf.cluster-cbgo4msoq86y.us-east-2.docdb.amazonaws.com:27017/cars?tls=true&replicaSet=rs0&readPreference=secondaryPreferred&retryWrites=false
 config:
   catalog:
