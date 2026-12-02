@@ -1,7 +1,7 @@
 # cars: perf environment (namespace tripforge-shopping).
 image:
   repository: __ECR_REGISTRY__/tripforge/cars
-  tag: 0.1.0-f2ce50b
+  tag: 0.1.0-2240f8c
 replicas: 2
 resources:
   requests:
